@@ -1,0 +1,23 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB 0419
+Abaqus 2020
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 19 tokens from Flexnet server localhost.
+<965 out of 1024 licenses remain available>.
+Begin Analysis Input File Processor
+2026/4/19 10:37:10
+Run pre.exe
+2026/4/19 10:39:04
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+2026/4/19 10:39:04
+Run standard.exe
+USING ACCELERATOR PLATFORM_CUDA
+2026/4/19 13:07:25
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+2026/4/19 13:07:26
+Run SMASimUtility.exe
+2026/4/19 13:07:26
+End SIM Wrap-up
+Abaqus JOB 0419 COMPLETED
